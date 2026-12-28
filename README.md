@@ -28,5 +28,5 @@ SystemVerilog, SDC constraints, Tcl for EDA automation, and CDC fundamentals.
 
 ## 📫 Connect with me
 
-- LinkedIn: [linkedin.com/in/saran-kumar-vlsi](https://www.linkedin.com/in/saran-kumar-vlsi)
+- LinkedIn: [linkedin.com/in/saran-kumar44](https://www.linkedin.com/in/saran-kumar44)
 - Location: Madurai, Tamil Nadu, India — open to VLSI internships
